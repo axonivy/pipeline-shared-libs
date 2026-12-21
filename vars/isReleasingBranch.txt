@@ -1,5 +1,5 @@
 <p>
-Checks if the current branch (<code>env.BRANCH_NAME</code>) or given branch is the master or a release branch
+Checks if the current branch (<code>env.BRANCH_NAME</code>) or given branch is the main or a release branch
 </p>
 <p>
 Supported Parameters:
@@ -15,8 +15,8 @@ Supported Parameters:
     <b>Examples:</b>
 </p>
 <pre>
-    def isMasterOrReleaseBranch = isReleasingBranch()
+    def isMainOrReleaseBranch = isReleasingBranch()
 </pre>
 <pre>
-    def isMasterOrReleaseBranch = isReleasingBranch(branchName: 'master')
+    def isMainOrReleaseBranch = isReleasingBranch(branchName: 'main')
 </pre>

@@ -30,5 +30,5 @@ Supported Parameters:
     <b>Example:</b>
 </p>
 <pre>
-    uploadBOM(projectName: 'dev.axonivy.com', projectVersion: 'master', bomFile: 'bom.json')
+    uploadBOM(projectName: 'dev.axonivy.com', projectVersion: 'main', bomFile: 'bom.json')
 </pre>
